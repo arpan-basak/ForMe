@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FORME® — Summer Collection</title>
+  <meta name="description" content="Shop FORME's summer edit of relaxed tailoring, lightweight knits and contemporary essentials for women and men.">
+  <link rel="preload" as="font" href="files/inter-latin-wght-normal.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="store.css">
+  <script defer src="store.js"></script>
+</head>
+<body>
+  <header>
+    <button id="menu" aria-label="Open menu" data-icon="menu"></button>
+    <a href="#" class="logo" aria-label="Forme home">FORME<sup>®</sup></a>
+    <nav aria-label="Main">
+      <button data-shop="all">New Arrivals</button>
+      <button data-shop="Women">Women</button>
+      <button data-shop="Men">Men</button>
+      <div class="collection">
+        <button id="collections" aria-expanded="false" aria-controls="edits">Collections <i data-icon="down"></i></button>
+        <div id="edits" hidden>
+          <button data-slide="0">Summer Edit</button>
+          <button data-slide="1">Women's Edit</button>
+          <button data-slide="2">Men's Edit</button>
+        </div>
+      </div>
+    </nav>
+    <div class="tools">
+      <button aria-label="Search" data-icon="search" id="search"></button>
+      <button aria-label="Wishlist" data-icon="heart" id="saved"></button>
+      <button aria-label="Shopping bag" id="bag"><i data-icon="bag"></i><span id="count">0</span></button>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-label="Featured collections" aria-roledescription="carousel">
+      <img class="active" src="images/summer.webp" fetchpriority="high" alt="Two models on the coast in a striped shirt and knit polo">
+      <img src="images/women.webp" alt="Woman wearing a red halter dress in the sun">
+      <img src="images/men.webp" alt="Man in a green striped rugby shirt beside the sea">
+      <div class="copy" aria-live="polite">
+        <p>Spring / Summer 2026</p>
+        <h1>Summer Edit</h1>
+        <button class="cta" data-shop="all">Shop Now <i data-icon="arrow"></i></button>
+      </div>
+      <div class="progress">
+        <button aria-label="Summer Edit" aria-pressed="true" data-slide="0"></button>
+        <button aria-label="Women's Edit" aria-pressed="false" data-slide="1"></button>
+        <button aria-label="Men's Edit" aria-pressed="false" data-slide="2"></button>
+      </div>
+      <div class="arrows">
+        <button aria-label="Previous collection" data-icon="arrow"></button>
+        <button aria-label="Next collection" data-icon="arrow"></button>
+      </div>
+    </section>
+    <section id="catalog" aria-labelledby="heading">
+      <div class="toolbar">
+        <h2 id="heading">New Arrivals</h2>
+        <button id="filter"><i data-icon="filter"></i><span>Filter</span></button>
+        <label class="sort">
+          <span>Sort by</span><i data-icon="down"></i>
+          <select aria-label="Sort by">
+            <option value="featured">Featured</option>
+            <option value="low">Price, low to high</option>
+            <option value="high">Price, high to low</option>
+            <option value="name">Name, A–Z</option>
+          </select>
+        </label>
+      </div>
+      <div id="chips"></div>
+      <div id="grid" aria-live="polite"></div>
+    </section>
+  </main>
+  <footer>
+    <a href="#" class="logo" aria-label="Forme home">FORME<sup>®</sup></a>
+    <span>© 2026 FORME</span>
+    <a href="#">Back to top <i data-icon="arrow"></i></a>
+  </footer>
+  <dialog aria-labelledby="panel-title">
+    <div class="panel-head">
+      <button id="back" aria-label="Back" data-icon="arrow" hidden></button>
+      <h2 id="panel-title"></h2>
+      <button aria-label="Close" data-icon="close" id="close"></button>
+    </div>
+    <div id="panel"></div>
+  </dialog>
+</body>
+</html>
