@@ -69,11 +69,62 @@
       <div id="chips"></div>
       <div id="grid" aria-live="polite"></div>
     </section>
+    <section id="product-page" hidden></section>
   </main>
   <footer>
-    <a href="#" class="logo" aria-label="Forme home">FORME<sup>®</sup></a>
-    <span>© 2026 FORME</span>
-    <a href="#">Back to top <i data-icon="arrow"></i></a>
+    <div class="footer-brand">
+      <a href="#" class="logo" aria-label="Forme home">FORME<sup>®</sup></a>
+      <button id="top" aria-label="Back to top" data-icon="arrow"></button>
+    </div>
+    <div class="share">
+      <span>Share</span>
+      <a aria-label="Share on Facebook" data-icon="facebook" target="_blank" rel="noopener noreferrer"></a>
+      <a aria-label="Share on X" data-icon="x" target="_blank" rel="noopener noreferrer"></a>
+      <a aria-label="Share on Pinterest" data-icon="pin" target="_blank" rel="noopener noreferrer"></a>
+      <a aria-label="Share by email" data-icon="mail"></a>
+      <button id="copy-link" aria-label="Copy link" data-icon="link"></button>
+      <small role="status"></small>
+    </div>
+    <div class="footer-sections">
+      <details>
+        <summary>Shop</summary>
+        <button data-shop="all">New arrivals</button>
+        <button data-shop="Women">Women</button>
+        <button data-shop="Men">Men</button>
+        <button data-shop="Outerwear">Outerwear</button>
+      </details>
+      <details>
+        <summary>Trending</summary>
+        <button data-slide="0">Summer edit</button>
+        <button data-shop="Tops">Tops</button>
+        <button data-shop="Dresses">Dresses</button>
+        <button data-shop="Bottoms">Bottoms</button>
+      </details>
+      <details>
+        <summary>Info</summary>
+        <button data-info="about">About FORME</button>
+        <button data-info="fit">Size guide</button>
+        <button data-info="orders">Shipping &amp; returns</button>
+        <button data-info="privacy">Privacy</button>
+      </details>
+      <details>
+        <summary>Explore</summary>
+        <button data-open="search">Search</button>
+        <button data-open="saved">Wishlist</button>
+        <button data-open="bag">Shopping bag</button>
+        <button data-info="faq">FAQs</button>
+      </details>
+      <div class="newsletter">
+        <h3>The FORME Letter</h3>
+        <p>New arrivals, seasonal edits and styling ideas.</p>
+        <form id="newsletter">
+          <input type="email" aria-label="Email address" placeholder="Email address" required>
+          <button data-icon="arrow" aria-label="Preview newsletter"></button>
+        </form>
+        <small>Demo signup · Preview the latest issue.</small>
+      </div>
+    </div>
+    <div class="copyright">© 2026 FORME <span>USD $</span></div>
   </footer>
   <dialog aria-labelledby="panel-title">
     <div class="panel-head">
